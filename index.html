@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>QuizMaster</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- ══ NAV ══ -->
+<nav class="nav">
+  <div class="nav-brand" id="nav-logo">QUIZ<span>MASTER</span></div>
+  <div class="nav-links">
+    <button class="nav-btn" data-screen="home">Home</button>
+    <button class="nav-btn" data-screen="leaderboard">Leaderboard</button>
+  </div>
+</nav>
+
+<!-- ══ SCREEN: HOME ══ -->
+<section class="screen active" id="screen-home">
+  <div class="home-hero">
+    <p class="hero-label">Challenge Your Mind</p>
+    <h1 class="hero-title">Pick a Quiz.<br>Prove Yourself.</h1>
+    <p class="hero-sub">Choose from our curated quiz library and put your knowledge to the test.</p>
+  </div>
+  <div class="quiz-grid" id="quiz-grid"></div>
+</section>
+
+<!-- ══ SCREEN: DETAILS ══ -->
+<section class="screen" id="screen-details">
+  <div class="details-wrap">
+    <button class="back-btn" data-screen="home">← Back to Quizzes</button>
+    <div class="det-badge" id="det-badge"></div>
+    <h2 class="det-title" id="det-title"></h2>
+    <p class="det-subject" id="det-subject"></p>
+    <p class="det-desc" id="det-desc"></p>
+    <div class="det-meta" id="det-meta"></div>
+    <button class="btn" id="btn-start">Start Quiz →</button>
+  </div>
+</section>
+
+<!-- ══ SCREEN: QUESTION ══ -->
+<section class="screen" id="screen-question">
+  <div class="q-wrap">
+    <div class="prog-head">
+      <span class="prog-label" id="prog-label">Question 1 of 5</span>
+      <span class="prog-score" id="prog-score">Score: 0</span>
+    </div>
+    <div class="prog-track">
+      <div class="prog-fill" id="prog-fill"></div>
+      <div class="prog-glow" id="prog-glow"></div>
+    </div>
+    <div class="q-card" id="q-card">
+      <p class="q-num" id="q-num">01</p>
+      <h2 class="q-text" id="q-text"></h2>
+      <div class="opts" id="opts"></div>
+    </div>
+    <button class="btn" id="btn-next" disabled>Next →</button>
+  </div>
+</section>
+
+<!-- ══ SCREEN: RESULTS ══ -->
+<section class="screen" id="screen-results">
+  <div class="res-wrap">
+    <div class="res-card">
+      <div class="res-icon" id="res-icon">🎯</div>
+      <h2 class="res-heading">Quiz Complete!</h2>
+      <p class="res-qtitle" id="res-qtitle"></p>
+      <div class="score-big">
+        <span class="score-n" id="score-n">0</span>
+        <span class="score-d" id="score-d">/ 0</span>
+      </div>
+      <p class="score-pct" id="score-pct"></p>
+      <div class="save-box">
+        <p class="save-label">Save your score to the leaderboard:</p>
+        <div class="save-row">
+          <input type="text" id="player-name" placeholder="Enter your name…" maxlength="30"/>
+          <button class="btn" id="btn-save">Save</button>
+        </div>
+        <p class="save-msg" id="save-msg"></p>
+      </div>
+      <div class="res-actions">
+        <button class="btn-ghost" data-screen="home">← All Quizzes</button>
+        <button class="btn-ghost" id="btn-lb">Leaderboard →</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ SCREEN: LEADERBOARD ══ -->
+<section class="screen" id="screen-leaderboard">
+  <div class="lb-wrap">
+    <button class="back-btn" data-screen="home">← Back to Quizzes</button>
+    <h2 class="lb-heading">🏆 Leaderboard</h2>
+    <p class="lb-sub">Top scores across all quizzes</p>
+    <div class="lb-filters" id="lb-filters">
+      <button class="filt on" data-filter="all">All</button>
+    </div>
+    <div class="lb-table-wrap">
+      <table class="lb-tbl">
+        <thead>
+          <tr>
+            <th>Rank</th>
+            <th>Player</th>
+            <th>Quiz</th>
+            <th>Score</th>
+            <th>%</th>
+            <th>Date</th>
+          </tr>
+        </thead>
+        <tbody id="lb-body"></tbody>
+      </table>
+      <p class="lb-empty" id="lb-empty" style="display:none">No scores yet — be the first!</p>
+    </div>
+    <button class="btn-danger" id="btn-clear">Clear All Scores</button>
+  </div>
+</section>
+
+<!-- Scripts -->
+<script src="app.js"></script>
+</body>
+</html>

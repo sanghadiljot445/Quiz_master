@@ -1,0 +1,119 @@
+[
+  {
+    "id": "q1",
+    "title": "JavaScript Fundamentals",
+    "subject": "Programming",
+    "difficulty": "Beginner",
+    "description": "Test your knowledge of JavaScript basics — variables, types, functions, and core language features. Perfect for those just starting their coding journey.",
+    "questions": [
+      {
+        "q": "Which keyword declares a block-scoped variable in modern JavaScript?",
+        "opts": ["var", "let", "define", "set"],
+        "a": 1
+      },
+      {
+        "q": "What does `typeof null` return in JavaScript?",
+        "opts": ["'null'", "'undefined'", "'object'", "'boolean'"],
+        "a": 2
+      },
+      {
+        "q": "Which method adds an element to the END of an array?",
+        "opts": ["push()", "pop()", "shift()", "unshift()"],
+        "a": 0
+      },
+      {
+        "q": "What is the result of `2 + '3'` in JavaScript?",
+        "opts": ["5", "'23'", "23", "NaN"],
+        "a": 1
+      },
+      {
+        "q": "Which of these is NOT a falsy value in JavaScript?",
+        "opts": ["0", "''", "'false'", "null"],
+        "a": 2
+      }
+    ]
+  },
+  {
+    "id": "q2",
+    "title": "World History: WWII",
+    "subject": "History",
+    "difficulty": "Intermediate",
+    "description": "A deep dive into the Second World War — major events, key figures, turning points, and the global consequences that shaped the modern world.",
+    "questions": [
+      {
+        "q": "In which year did World War II officially begin?",
+        "opts": ["1937", "1938", "1939", "1941"],
+        "a": 2
+      },
+      {
+        "q": "What was the code name for the Allied invasion of Normandy?",
+        "opts": ["Operation Barbarossa", "Operation Overlord", "Operation Market Garden", "Operation Torch"],
+        "a": 1
+      },
+      {
+        "q": "Which country did Germany invade to trigger Britain and France's declaration of war?",
+        "opts": ["France", "Denmark", "Poland", "Czechoslovakia"],
+        "a": 2
+      },
+      {
+        "q": "The Battle of Stalingrad was a turning point on which front?",
+        "opts": ["Pacific", "Western", "African", "Eastern"],
+        "a": 3
+      },
+      {
+        "q": "Which conference in 1945 planned the final stages of the war in Europe?",
+        "opts": ["Tehran", "Potsdam", "Yalta", "Casablanca"],
+        "a": 2
+      },
+      {
+        "q": "What was the name of the US project that developed the atomic bomb?",
+        "opts": ["Project Apollo", "Manhattan Project", "Operation Trinity", "Project Prometheus"],
+        "a": 1
+      }
+    ]
+  },
+  {
+    "id": "q3",
+    "title": "Human Biology",
+    "subject": "Science",
+    "difficulty": "Advanced",
+    "description": "Challenge yourself with questions on human anatomy, physiology, and cellular biology. Designed for students with a solid science foundation.",
+    "questions": [
+      {
+        "q": "Which organelle is known as the 'powerhouse of the cell'?",
+        "opts": ["Nucleus", "Ribosome", "Mitochondria", "Golgi Apparatus"],
+        "a": 2
+      },
+      {
+        "q": "What type of blood cell carries oxygen throughout the body?",
+        "opts": ["White blood cells", "Platelets", "Plasma cells", "Red blood cells"],
+        "a": 3
+      },
+      {
+        "q": "Which part of the brain controls balance and coordination?",
+        "opts": ["Cerebrum", "Hypothalamus", "Cerebellum", "Medulla"],
+        "a": 2
+      },
+      {
+        "q": "DNA replication occurs in which phase of the cell cycle?",
+        "opts": ["G1 phase", "S phase", "G2 phase", "M phase"],
+        "a": 1
+      },
+      {
+        "q": "Which enzyme is responsible for unwinding DNA during replication?",
+        "opts": ["DNA Polymerase", "Ligase", "Primase", "Helicase"],
+        "a": 3
+      },
+      {
+        "q": "The sinoatrial (SA) node is located in which chamber?",
+        "opts": ["Left ventricle", "Right atrium", "Left atrium", "Right ventricle"],
+        "a": 1
+      },
+      {
+        "q": "Which neurotransmitter is primarily associated with reward and motivation?",
+        "opts": ["Serotonin", "GABA", "Dopamine", "Acetylcholine"],
+        "a": 2
+      }
+    ]
+  }
+]
